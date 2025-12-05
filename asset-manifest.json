@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Portfolio/static/css/main.393b8458.css",
+    "main.js": "/Portfolio/static/js/main.6439954e.js",
+    "static/js/453.6264690d.chunk.js": "/Portfolio/static/js/453.6264690d.chunk.js",
+    "static/media/project_img_1.png": "/Portfolio/static/media/project_img_1.808d6e3f22919dbfa349.png",
+    "static/media/project_img_2.png": "/Portfolio/static/media/project_img_2.ec0f77098415ee66d5cd.png",
+    "static/media/Portfolio_img.jpg": "/Portfolio/static/media/Portfolio_img.bdc721d4d83efa3aa2b1.jpg",
+    "static/media/project_img.png": "/Portfolio/static/media/project_img.f43e0cd8fc1a98411fe9.png",
+    "static/media/Santhosh T.resume.pdf": "/Portfolio/static/media/Santhosh T.resume.60a37f11a21b33b6d86c.pdf",
+    "index.html": "/Portfolio/index.html",
+    "main.393b8458.css.map": "/Portfolio/static/css/main.393b8458.css.map",
+    "main.6439954e.js.map": "/Portfolio/static/js/main.6439954e.js.map",
+    "453.6264690d.chunk.js.map": "/Portfolio/static/js/453.6264690d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.393b8458.css",
+    "static/js/main.6439954e.js"
+  ]
+}
