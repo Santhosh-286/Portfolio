@@ -31,7 +31,7 @@ export default function Header() {
     <header>
       <div className="navbar">
         <div className="logo">
-          <h1>SANTHOSH</h1>
+          <h1>SANTHOSH T</h1>
         </div>
 
         <ul ref={menuRef} className="nav-menu">
