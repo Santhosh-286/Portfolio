@@ -54,6 +54,7 @@ header {
     rgba(99, 13, 178, 1) 100%
   );
   -webkit-background-clip: text;
+  text-decoration: none;
 }
 ul.nav-menu {
   display: flex;

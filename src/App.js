@@ -17,6 +17,11 @@ import { useState } from "react";
 
 import SkillsSection from "./SkillsSection";
 import Tab from "./Tab";
+import {
+  faGithub,
+  faInstagram,
+  faLinkedin,
+} from "@fortawesome/free-brands-svg-icons";
 export default function App() {
   useEffect(() => {
     document.title = "My Portfolio";
